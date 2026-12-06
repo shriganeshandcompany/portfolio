@@ -21,7 +21,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const isHi = locale === 'hi';
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://shri-ganesh-company.vercel.app';
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.shriganeshandcompany.in';
 
   const title = isHi
     ? 'श्री गणेश एंड कंपनी | विनिर्माण उद्योगों के लिए मैनपावर एवं स्टाफिंग समाधान गाज़ियाबाद'

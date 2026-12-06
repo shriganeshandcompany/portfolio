@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://shri-ganesh-company.vercel.app';
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.shriganeshandcompany.in';
   const routes = ['', '/about', '/services', '/contact', '/register'];
   const locales = ['en', 'hi'];
 

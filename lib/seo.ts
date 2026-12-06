@@ -1,6 +1,6 @@
 export function getLocalBusinessSchema(locale: string) {
   const isHi = locale === 'hi';
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://shriganeshandcompany.com';
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.shriganeshandcompany.in';
 
   return {
     '@context': 'https://schema.org',
