@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" role="img" aria-labelledby="title desc">
+  <title id="title">Shri Ganesh and Company</title>
+  <desc id="desc">SG monogram with an industrial gear and gold swoosh, followed by the company name and manpower solutions tagline.</desc>
+  <defs>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E5AA8"/>
+      <stop offset="1" stop-color="#0B2D4F"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F5A623"/>
+      <stop offset="1" stop-color="#E58B12"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(22 18)">
+    <path d="M105 8l13 8 17-2 8 15 16 7-1 18 11 13-8 16 4 17-14 11-4 17-18 2-12 13-16-7-16 7-12-13-18-2-4-17-14-11 4-17-8-16 11-13-1-18 16-7 8-15 17 2z"
+          fill="none" stroke="#0B2D4F" stroke-width="8" stroke-linejoin="round"/>
+    <circle cx="105" cy="91" r="56" fill="#F8FAFC" stroke="#1E5AA8" stroke-width="5"/>
+    <path d="M64 111c8-24 25-35 41-35 18 0 34 11 42 35" fill="none" stroke="#0B2D4F" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="105" cy="58" r="13" fill="#F5A623"/>
+    <path d="M91 54h28l-4-17h-20z" fill="#F5A623"/>
+    <path d="M105 76v36M85 91l20 12 20-12" fill="none" stroke="#1E5AA8" stroke-width="7" stroke-linecap="round"/>
+    <path d="M18 145c39 27 108 31 165-8-35 50-121 66-179 24z" fill="url(#gold)"/>
+    <path d="M35 157c44 13 90 8 130-13" fill="none" stroke="#FFFFFF" stroke-width="4" opacity=".9"/>
+  </g>
+  <g transform="translate(230 82)">
+    <text x="0" y="0" font-family="Arial, Helvetica, sans-serif" font-size="57" font-weight="700" fill="#0B2D4F">Shri Ganesh</text>
+    <text x="0" y="65" font-family="Arial, Helvetica, sans-serif" font-size="57" font-weight="700" fill="#0B2D4F">and Company</text>
+    <rect x="2" y="88" width="74" height="5" rx="2.5" fill="#F5A623"/>
+    <text x="91" y="99" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="2.2" fill="#1E5AA8">MANPOWER &amp; STAFFING SOLUTIONS</text>
+  </g>
+</svg>

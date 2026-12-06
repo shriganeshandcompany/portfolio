@@ -1,0 +1,291 @@
+{
+  "brand": {
+    "name": "Shri Ganesh and Company",
+    "tagline": "Manpower & Official Staffing Solutions",
+    "shortTagline": "Manpower & Staffing Solutions",
+    "address": "Plot No. 12 & 12A, Keshavkunj, Govindpuram, PIN 201013, India",
+    "addressShort": "Plot No. 12 & 12A, Keshavkunj, Govindpuram, 201013",
+    "phone1": "+91 9354634515",
+    "phone2": "+91 9450011337",
+    "email": "shriganeshandcompany.337@gmail.com"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "contact": "Contact",
+    "jobRegistration": "Job Registration",
+    "getQuote": "Request Manpower",
+    "language": "Language",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "home": {
+    "heroBadge": "Reliable Manpower Solutions for Industries",
+    "heroTitle": "Trusted Manpower & Official Staffing Partner for the Manufacturing Sector",
+    "heroSubtitle": "Providing skilled, semi-skilled, and official staff to leading manufacturing industries with a strong focus on the Glass, UPVC, Aluminium Door, and Paper sectors.",
+    "ctaRequestManpower": "Request Manpower",
+    "ctaServices": "Our Services",
+    "ctaRegister": "Register for Job",
+    "features": {
+      "skilledManpower": "Skilled Manpower",
+      "officialStaff": "Official Staff",
+      "industryExpertise": "Industry Expertise",
+      "quickDeployment": "Quick Deployment"
+    },
+    "stats": {
+      "manpowerDeployed": "5000+",
+      "manpowerDeployedLabel": "Manpower Deployed",
+      "experience": "10+",
+      "experienceLabel": "Years of Industry Experience",
+      "clients": "100+",
+      "clientsLabel": "Industry Clients",
+      "sectors": "3+",
+      "sectorsLabel": "Core Sectors of Expertise",
+      "metricNotice": "Operational benchmarks representative of ongoing industrial deployment capacity."
+    },
+    "expertise": {
+      "title": "Our Core Expertise",
+      "subtitle": "Specialized workforce solutions tailored to specific manufacturing verticals.",
+      "glass": {
+        "title": "Glass Sector",
+        "description": "Comprehensive manpower support for glass manufacturing, flat glass processing, tempering, and handling units."
+      },
+      "upvc": {
+        "title": "UPVC & Aluminium Door",
+        "description": "Skilled fabrication teams, machine operators, assembly line workers, and installation technicians."
+      },
+      "paper": {
+        "title": "Paper Industries",
+        "description": "Trained manpower for paper mills, pulp processing, corrugated packaging, and bulk shipping operations."
+      }
+    },
+    "services": {
+      "title": "Our Services",
+      "subtitle": "End-to-end workforce provisioning engineered for manufacturing uptime and efficiency.",
+      "manpowerSupply": {
+        "title": "Manpower Supply",
+        "description": "Skilled, semi-skilled, and unskilled workforce vetted for industrial discipline, safety compliance, and production demands."
+      },
+      "officialPlacement": {
+        "title": "Official Staff Placement",
+        "description": "Qualified administrative, store management, dispatch supervisors, accounting, and plant coordination personnel."
+      },
+      "industryStaffing": {
+        "title": "Industry Staffing",
+        "description": "Customized workforce modules deployed specifically for continuous manufacturing and industrial plants."
+      },
+      "projectStaffing": {
+        "title": "Project & Contract Staffing",
+        "description": "Flexible and scalable staffing solutions for seasonal spikes, factory expansions, and plant turnaround cycles."
+      }
+    },
+    "process": {
+      "title": "How We Deliver",
+      "subtitle": "A streamlined four-step deployment cycle that ensures rapid turnaround and exact role fit.",
+      "step1Title": "Requirement Discussion",
+      "step1Desc": "In-depth consultation to map shift timings, technical skill requirements, headcount, and factory compliance needs.",
+      "step2Title": "Workforce Screening",
+      "step2Desc": "Rigorous verification of candidate identity, physical fitness, machine familiarity, and background credentials.",
+      "step3Title": "Deployment & Induction",
+      "step3Desc": "On-site reporting with safety gear orientation, attendance onboarding, and shift supervisor assignment.",
+      "step4Title": "Ongoing Management",
+      "step4Desc": "Continuous attendance tracking, grievance redressal, compliance oversight, and swift replacement buffer."
+    },
+    "partners": {
+      "title": "Our Esteemed Partners",
+      "subtitle": "Trusted by leading manufacturing and industrial enterprises.",
+      "items": {
+        "shankar1": {
+          "name": "SHANKAR FENESTRATIONS & GLASSES INDIA",
+          "tag": "Glass & Fenestration"
+        },
+        "shankar2": {
+          "name": "Shankar Fenestration & Glasses 2 unit",
+          "tag": "Unit 2 • Glass & Fenestration"
+        },
+        "sheetal": {
+          "name": "Sheetal Mercantile private limited Sahibabad",
+          "tag": "Sahibabad • Packaging & Films"
+        },
+        "birkan": {
+          "name": "Birkan Engineering Industries Pvt Ltd",
+          "tag": "Safety & Architectural Glass"
+        },
+        "vdhOrganics": {
+          "name": "VDH Organics Pvt. Ltd",
+          "tag": "Organics & Essential Oils"
+        },
+        "vdhAreochem": {
+          "name": "VDH Areochem Pvt. Ltd",
+          "tag": "Aromatic Chemicals"
+        }
+      }
+    },
+    "gallery": {
+      "badge": "On-Site Operations",
+      "title": "Industrial Operations & Workforce in Action",
+      "subtitle": "Real factory floors, fabrication units, and packaging lines powered by our deployed teams.",
+      "categories": {
+        "glass": "Glass Processing",
+        "upvc": "UPVC & Aluminium",
+        "packaging": "Packaging & Printing",
+        "logistics": "Dispatch & Loading"
+      },
+      "items": {
+        "op1": "CNC Glass Cutting Table Operations",
+        "op2": "Flat Glass Storage & Crating Yard",
+        "op3": "Glass Tempering & Processing Floor",
+        "op4": "Glass Loading & Dispatch Operations",
+        "op5": "UPVC & Aluminium Profile Fabrication Plant",
+        "op6": "Precision Window & Door Frame Assembly",
+        "op7": "Finished UPVC Windows Ready for Dispatch",
+        "op8": "Architectural Bi-Fold Aluminium & Glass Doors",
+        "op9": "Automated Packaging & Converting Line"
+      }
+    },
+    "jobBanner": {
+      "title": "Looking for a Job in Manufacturing?",
+      "subtitle": "Register with us today to access verified job opportunities in leading manufacturing plants.",
+      "cta": "Register Now"
+    }
+  },
+  "about": {
+    "title": "About Shri Ganesh and Company",
+    "subtitle": "Empowering Indian manufacturing with reliable workforce solutions and ethical staffing practices.",
+    "missionTitle": "Our Mission",
+    "missionDesc": "To bridge the operational manpower gap in core manufacturing sectors by delivering disciplined, verified, and productive personnel on demand.",
+    "visionTitle": "Our Vision",
+    "visionDesc": "To be the most dependable staffing partner for industrial manufacturing hubs across Northern India, recognized for integrity, timely deployment, and worker welfare.",
+    "valuesTitle": "Core Commitments",
+    "value1Title": "Ethical Compliance",
+    "value1Desc": "Strict adherence to statutory labour regulations, timely wage disbursements, and fair employment standards.",
+    "value2Title": "Sector Specialization",
+    "value2Desc": "Deep operational familiarity with glass tempering, door window fabrication, and paper corrugation processes.",
+    "value3Title": "Rapid Turnaround",
+    "value3Desc": "Pre-vetted manpower pools enabling swift onboarding to minimize plant idle time.",
+    "value4Title": "Worker Welfare & Safety",
+    "value4Desc": "Emphasis on personal protective equipment (PPE), plant safety standards, and dignified work environments."
+  },
+  "services": {
+    "title": "Staffing & Workforce Solutions",
+    "subtitle": "Targeted personnel services designed to keep factory production lines moving without interruption.",
+    "skilled": {
+      "title": "Skilled Workforce",
+      "desc": "Certified CNC operators, welders, glass cutting specialists, machine operators, electricians, and maintenance fitters."
+    },
+    "semiSkilled": {
+      "title": "Semi-Skilled Workforce",
+      "desc": "Machine helpers, packaging assistants, material handlers, inspection support, and sorting operators."
+    },
+    "unskilled": {
+      "title": "Unskilled & General Labour",
+      "desc": "Loading and unloading personnel, warehouse helpers, cleaning and housekeeping teams, and raw material handlers."
+    },
+    "admin": {
+      "title": "Office & Administrative Staff",
+      "desc": "Inventory store keepers, dispatch clerks, accounts assistants, data entry operators, and site supervisors."
+    },
+    "complianceNote": "All deployments adhere strictly to factory safety regulations and statutory compliance mandates."
+  },
+  "contact": {
+    "title": "Contact Our Team",
+    "subtitle": "Discuss your manpower requirements or schedule a consultation with our staffing coordinators.",
+    "getInTouch": "Get In Touch",
+    "officeLocation": "Office Address",
+    "directPhones": "Call Us",
+    "emailUs": "Email Inquiries",
+    "workingHours": "Operating Hours",
+    "workingHoursVal": "Monday – Saturday: 9:00 AM – 7:00 PM (IST)",
+    "formTitle": "Request Manpower",
+    "formSubtitle": "Looking for reliable industrial manpower or official staff? Share your company's requirements below and our service team will deploy verified personnel."
+  },
+  "register": {
+    "title": "Job Seeker Registration",
+    "subtitle": "Register your profile with Shri Ganesh and Company to get placed in reputable manufacturing units.",
+    "formTitle": "Candidate Application Form",
+    "formSubtitle": "Please provide your verified details. There is no fee for job registration.",
+    "privacyNotice": "Your information will be securely stored and only used to contact you regarding relevant job opportunities. We never charge candidates for placements."
+  },
+  "forms": {
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Enter your full name",
+    "companyName": "Company Name",
+    "companyNamePlaceholder": "e.g. Acme Glass Industries Pvt Ltd",
+    "workEmail": "Email Address",
+    "workEmailPlaceholder": "name@company.com",
+    "phone": "Phone Number",
+    "phonePlaceholder": "10-digit mobile number",
+    "industry": "Industry Sector",
+    "industrySelect": "Select industry",
+    "industryGlass": "Glass Sector",
+    "industryUpvc": "UPVC & Aluminium Door",
+    "industryPaper": "Paper Industries",
+    "industryOther": "Other Manufacturing",
+    "serviceCategory": "Manpower Service Needed",
+    "serviceCategorySelect": "Select manpower service",
+    "serviceSkilled": "Skilled Manpower (Operators / Technicians)",
+    "serviceSemiSkilled": "Semi-Skilled Manpower (Helpers / Line Staff)",
+    "serviceUnskilled": "Unskilled / General Labour",
+    "serviceOfficial": "Official / Administrative Staff",
+    "serviceContract": "Full Plant / Contract Staffing",
+    "urgency": "Deployment Timeline",
+    "urgencySelect": "Select timeline",
+    "urgencyImmediate": "Immediate (Within 48 Hours)",
+    "urgencyWeek": "Within 1 Week",
+    "urgencyPlanned": "Planned / Ongoing Contract",
+    "requirement": "Staffing Requirement Details",
+    "requirementPlaceholder": "Describe the roles, number of workers, shift requirements, and timeline...",
+    "headcount": "Approximate Headcount Needed",
+    "headcountSelect": "Select headcount range",
+    "headcount1": "1 - 10 Workers",
+    "headcount2": "11 - 50 Workers",
+    "headcount3": "50+ Workers",
+    "contactPreference": "Preferred Contact Method",
+    "contactPhone": "Phone Call",
+    "contactEmail": "Email",
+    "contactWhatsapp": "WhatsApp",
+    "consentBusiness": "I consent to Shri Ganesh and Company contacting me regarding this staffing inquiry.",
+    "consentCandidate": "I consent to Shri Ganesh and Company storing my information and contacting me for suitable job opportunities.",
+    "submitEnquiry": "Submit Enquiry",
+    "submitApplication": "Submit Application",
+    "submitting": "Submitting...",
+    "city": "Current City / District",
+    "cityPlaceholder": "e.g. Ghaziabad, Noida, Delhi NCR",
+    "roleCategory": "Job Role / Skill Category",
+    "roleCategorySelect": "Select primary skill category",
+    "roleSkilled": "Skilled Operator / Technician",
+    "roleSemiSkilled": "Semi-Skilled Machine Helper",
+    "roleUnskilled": "Unskilled / General Labour",
+    "roleOffice": "Office / Store / Dispatch Staff",
+    "experience": "Total Experience",
+    "experienceSelect": "Select experience",
+    "expFresher": "Fresher (0 years)",
+    "exp1": "1 - 2 Years",
+    "exp2": "3 - 5 Years",
+    "exp3": "5+ Years",
+    "qualification": "Highest Qualification",
+    "qualificationSelect": "Select education level",
+    "qualSchool": "10th / Below",
+    "qual12th": "12th Standard",
+    "qualIti": "ITI / Diploma",
+    "qualGrad": "Graduate & Above",
+    "resume": "Upload Resume (Optional, PDF max 5MB)",
+    "resumeHint": "PDF format only, maximum 5 MB",
+    "resumeSelected": "Selected file",
+    "successTitle": "Submission Received Successfully!",
+    "successMessage": "Thank you for reaching out. Your reference number is",
+    "successCandidateMessage": "Your candidate profile has been registered. Our recruitment team will review your application and contact you when matching vacancies open.",
+    "submitAnother": "Submit Another Request"
+  },
+  "footer": {
+    "desc": "Leading manpower and official staffing partner for manufacturing industries. Providing dependable skilled, semi-skilled, and administrative workforce.",
+    "quickLinks": "Quick Links",
+    "sectors": "Core Sectors",
+    "contactInfo": "Headquarters",
+    "rights": "All rights reserved.",
+    "developedBy": "Designed and developed by",
+    "disclaimer": "Shri Ganesh and Company complies with all applicable labour regulations and equal opportunity employment guidelines."
+  }
+}
+
